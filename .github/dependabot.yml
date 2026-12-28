@@ -5,5 +5,5 @@ updates:
     schedule:
       interval: weekly
     ignore:
-      - dependency-name: "madmoneymike5/review-stack-control*"
+      - dependency-name: "SarahUnbound/review-stack-control*"
     open-pull-requests-limit: 5
